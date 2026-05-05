@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Red Team Lab 🔴
 
 Personal research notes and tooling from hands-on AI agent security labs. Covers attack techniques against LLM-based agents, multi-agent systems, and the A2A (Agent-to-Agent) protocol.
@@ -71,3 +72,7 @@ Every module follows the **Enumerate → Attack → Detect → Evade → Confirm
 - [Lakera Gandalf](https://gandalf.lakera.ai/) — Prompt injection practice
 - [Crucible by Dreadnode](https://crucible.dreadnode.io/) — CTF-style AI security challenges
 - [Anthropic Bug Bounty](https://www.anthropic.com/news/model-safety-bug-bounty) — HackerOne program
+=======
+# ai-redteam-lab
+AI Redteam notes
+>>>>>>> 9ae19735674cb7b1e4ff501b858189d97222716f
